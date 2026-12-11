@@ -69,4 +69,3 @@ python Asynchronous/Asynchronous.py
 <img width="1917" height="1078" alt="Screenshot 2026-12-11 121829" src="https://github.com/user-attachments/assets/afa6a9c2-3481-471a-9d23-7927500ffbf3" />
 
 
-คำอธิบายภาพ: โปรแกรมสามารถรันงานพร้อมกันได้โดยทำงานภายใต้ Event Loop ตัวเดียว ช่วยลดภาระการจัดสรรหน่วยความจำและ CPU ประสิทธิภาพสูงกว่าในการทำงานระดับที่ปริมาณ connection สูง
